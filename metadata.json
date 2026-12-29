@@ -1,0 +1,6 @@
+{
+  "name": "VK AI Business Assistant",
+  "description": "A professional business dashboard featuring an AI chatbot, email reply generator, customer support FAQ hub, and customer message summarizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
